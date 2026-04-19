@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Appointment Receipt</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#fef6fb;
+margin:0;
+}
+
+header{
+background:#cdb4db;
+padding:20px;
+text-align:center;
+}
+
+.receipt{
+width:400px;
+margin:60px auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+text-align:center;
+}
+
+p{
+font-size:16px;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#a2d2ff;
+border:none;
+border-radius:20px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Appointment Confirmed</h1>
+</header>
+
+<div class="receipt">
+
+<h2>Payment Receipt</h2>
+
+<p><b>Patient Name:</b> <span id="pname"></span></p>
+<p><b>Doctor:</b> <span id="doc"></span></p>
+<p><b>Date:</b> <span id="date"></span></p>
+<p><b>Time:</b> <span id="time"></span></p>
+<p><b>Amount Paid:</b> ₹300</p>
+<p><b>Status:</b> Confirmed</p>
+
+<br>
+
+<button onclick="window.print()">Download / Print Receipt</button>
+
+</div>
+
+<script>
+document.getElementById("pname").innerText = localStorage.getItem("name");
+document.getElementById("doc").innerText = localStorage.getItem("doctor");
+document.getElementById("date").innerText = localStorage.getItem("date");
+document.getElementById("time").innerText = localStorage.getItem("time");
+</script>
+
+</body>
+</html>
+

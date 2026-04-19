@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Payment</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#fef6fb;
+margin:0;
+}
+
+header{
+background:#cdb4db;
+padding:20px;
+text-align:center;
+}
+
+.container{
+width:400px;
+margin:60px auto;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.payment-option{
+margin:15px 0;
+}
+
+button{
+background:#a2d2ff;
+border:none;
+padding:12px 20px;
+border-radius:20px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#bde0fe;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Appointment Payment</h1>
+</header>
+
+<div class="container">
+
+<h2>Consultation Fee</h2>
+<h3>₹300</h3>
+
+<form action="receipt.html">
+
+<div class="payment-option">
+<input type="radio" name="payment"> UPI
+</div>
+
+<div class="payment-option">
+<input type="radio" name="payment"> Credit / Debit Card
+</div>
+
+<div class="payment-option">
+<input type="radio" name="payment"> Pay at Clinic
+</div>
+
+<br>
+
+<button type="submit">Proceed</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
+
